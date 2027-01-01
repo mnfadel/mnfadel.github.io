@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy notice | MyAi for Oracle Fusion</title>
+<style>:root{color-scheme:light dark;--ink:#172033;--soft:#56607a;--line:#dfe3ee;--bg:#fff;--link:#0a6f8c}
+@media(prefers-color-scheme:dark){:root{--ink:#e8ecf7;--soft:#a5aec6;--line:#323a50;--bg:#121725;--link:#63c7e2}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+header,main,footer{max-width:760px;margin:auto;padding:20px}header,footer{display:flex;flex-wrap:wrap;gap:8px 20px}
+header{border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);margin-top:32px}
+a{color:var(--link)}header a:first-child{font-weight:700;margin-right:auto}h1{line-height:1.2;margin:24px 0 4px}
+h2{font-size:1.15rem;margin:32px 0 8px}.meta{color:var(--soft);margin-top:0}li{margin:6px 0}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+th,td{border-bottom:1px solid var(--line);padding:10px 12px 10px 0;text-align:left;vertical-align:top}
+.draft{border:1px solid #c98a12;border-radius:8px;padding:12px 16px}</style>
+</head>
+<body>
+<header><a href="/">MyAi for Oracle Fusion</a></header>
+<main>
+<h1>Privacy notice</h1>
+<p class="meta">For the MyAi beta. Version beta-2027-01</p>
+<h2>1. Who we are</h2>
+<p>Mohamad Fadel, an individual based in Beirut, Lebanon, provides MyAi for Oracle Fusion. Contact: <a href="mailto:mnfadel@proton.me">mnfadel@proton.me</a>. For personal data inside a customer's Oracle Fusion Cloud, the customer decides how it is used and we process it for them under the <a href="/legal/dpa.html">Data processing addendum</a>. This notice covers the data we handle to run accounts, security and the website.</p>
+<h2>2. This website</h2>
+<p>The website at myaiapps.xyz sets no cookies of ours and uses no analytics or advertising. It is hosted on GitHub Pages, and its home page loads a font from Google, so GitHub and Google receive standard request data such as your IP address.</p>
+<h2>3. What we keep to run the Service</h2>
+<div class="scroll"><table>
+<thead><tr><th>Data</th><th>Why</th><th>Kept</th></tr></thead><tbody>
+<tr><td>Administrators' e-mail addresses, company name, e-mail domains, and which terms were accepted, when and by whom</td><td>Running the organisation, service notices, a record of the agreement</td><td>Until your organisation is closed</td></tr>
+<tr><td>The organisation's Oracle client secret, Anthropic API key (if given), custom report definitions, and a copy of its Oracle API description</td><td>Connecting to Oracle and Claude, and running reports</td><td>Until your organisation is closed and we delete them</td></tr>
+<tr><td>Addresses administrators send invitations to</td><td>Sending the invitation</td><td>Not stored by us. Our e-mail provider keeps addresses that bounce or complain, so we don't write to them again</td></tr>
+<tr><td>Users' names, e-mail addresses, and when they linked Oracle and last used MyAi</td><td>Counting users, and showing administrators who uses MyAi</td><td>30 days after last use (a lapsed entry goes the next time the list is written), or until an administrator removes the user</td></tr>
+<tr><td>Oracle user identifiers and encrypted Oracle sign-in tokens</td><td>Acting as the user in Oracle</td><td>Up to 30 days after last use</td></tr>
+<tr><td>An administrator's encrypted Oracle sign-in for the release check, only if they opt in</td><td>Noticing Oracle's quarterly updates</td><td>Until revoked, or 180 days after last use</td></tr>
+<tr><td>Each user's memory: names they used, report settings, and ledger access choices</td><td>Not asking for the same names again</td><td>Used for 180 days after last use, then deleted when the user's record is next updated or expires. Users of the browser chat can see it and forget any item there; anyone else can ask us</td></tr>
+<tr><td>Lessons from answers a user corrected (see below)</td><td>Getting the next answer right</td><td>Until you ask us to delete them; a retired lesson is no longer used. Example values are removed at the user's next use after 180 days without use</td></tr>
+<tr><td>Browser chats: questions, answers, and the tables and files shown, encrypted</td><td>Showing users their own chats</td><td>30 days after the last message (files: 30 days after they were made), or until the user deletes them</td></tr>
+<tr><td>Browser chat: acceptance of the first-use notice</td><td>A record of what was agreed</td><td>3 years</td></tr>
+<tr><td>Usage counts per organisation, with users shown only as a keyed hash; monthly token counts</td><td>Capacity, quality and budgets</td><td>Up to 400 days</td></tr>
+<tr><td>Security logs: organisation, user identifier, tool, time, duration and outcome; administrators' e-mail addresses in service notices; error messages from Oracle</td><td>Security and troubleshooting</td><td>30 days</td></tr>
+<tr><td>The console's audit trail of sign-ins and changes</td><td>Accountability</td><td>730 days</td></tr>
+<tr><td>Improvement feedback, only if the user opts in: organisation, module, verdict, Oracle resource and field names, keyed user hash</td><td>Improving the Service</td><td>120 days; the choice itself 400 days</td></tr>
+<tr><td>Anonymous test cases made from corrections</td><td>Checking that the same mistake doesn't return</td><td>No fixed limit</td></tr>
+</tbody></table></div>
+<p>After data is deleted or expires, encrypted traces can stay in the server's storage files until those are next compacted, and in backups and older versions for up to 90 days after that.</p>
+<h2>4. Lessons</h2>
+<p>When a user corrects an answer, MyAi keeps the situation, the mistake and the right rule, with a short example. It applies to that user at once. Colleagues only get a general version, without the example and with names, codes, numbers and dates replaced as far as MyAi can recognise them. If the user agrees to share it and the organisation allows it, that general version can also help other customers once three organisations have made the same fix. Users can retire their own lessons, which stops their use for that user but keeps the record. A general version already in use for others stays.</p>
+<h2>5. Data from your Oracle Fusion Cloud</h2>
+<p>MyAi retrieves Oracle data as the user who asks, and does not write the results to its logs.</p>
+<ul>
+<li><strong>In Claude,</strong> MyAi passes the data to the user's Claude session. We hold a large result in the server's memory for up to 30 minutes, and a report file, encrypted, for up to 15 minutes. The conversation is covered by your agreement with Anthropic.</li>
+<li><strong>In the browser chat,</strong> MyAi sends the question and the data its answer needs to Anthropic's API, using your organisation's own API key, and keeps the chat as shown above.</li>
+<li>Memory and lessons can contain names from Oracle, and a user's own lessons can contain codes and figures.</li>
+</ul>
+<h2>6. Who receives data</h2>
+<p>The <a href="/legal/subprocessors.html">companies that run the Service for us</a>, Anthropic as described above, and authorities where the law requires it. We don't sell personal data.</p>
+<h2>7. Where it is processed</h2>
+<p>The Service is hosted on Amazon Web Services in Frankfurt, EU. We run it from Lebanon, so administrator access can happen from there.</p>
+<h2>8. Your rights</h2>
+<p>You can ask to see, correct or delete your personal data, or object to how we use it, by writing to <a href="mailto:mnfadel@proton.me">mnfadel@proton.me</a>. Depending on where you live, you may also complain to a data protection authority. For data in your employer's Oracle Fusion Cloud, ask your employer first.</p>
+</main>
+<footer><a href="/legal/terms.html">Terms</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/dpa.html">Data processing</a><a href="/legal/subprocessors.html">Subprocessors</a></footer>
+</body>
+</html>
